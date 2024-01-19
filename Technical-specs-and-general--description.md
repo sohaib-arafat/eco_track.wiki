@@ -60,7 +60,7 @@ const queryAsync = async (sql, params) => {
 ```
 
 #### Dependents used in this project
-- "google-cloud/pubsub": [Google Cloud Pub/Sub](https://www.npmjs.com/package/@google-cloud/pubsub)
+- "@google-cloud/pubsub": [Google Cloud Pub/Sub](https://www.npmjs.com/package/@google-cloud/pubsub)
 - "axios": [Axios](https://www.npmjs.com/package/axios)
 - "bcrypt": [Bcrypt](https://www.npmjs.com/package/bcrypt)
 - "dotenv": [Dotenv](https://www.npmjs.com/package/dotenv)
