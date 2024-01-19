@@ -59,7 +59,7 @@ const queryAsync = async (sql, params) => {
   const result = await queryAsync(existingUserQuery, [email.toLowerCase()]);
 ```
 
-#### Dependents used in this project
+#### Dependencies used in this project
 - "@google-cloud/pubsub": [Google Cloud Pub/Sub](https://www.npmjs.com/package/@google-cloud/pubsub)
 - "axios": [Axios](https://www.npmjs.com/package/axios)
 - "bcrypt": [Bcrypt](https://www.npmjs.com/package/bcrypt)
